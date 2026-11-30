@@ -66,7 +66,7 @@ Manter o `Tradutor-Libraille` como biblioteca Python separada e instalada via `p
    uvicorn main:app --reload
    ```
 
-5. Acesse a documentação interativa em `[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)` para testar o endpoint `POST /traduzir`.
+5. Acesse a documentação interativa em `http://127.0.0.1:8000/docs` para testar o endpoint `POST /traduzir`.
 
 ---
 
